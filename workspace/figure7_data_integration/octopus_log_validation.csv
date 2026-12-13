@@ -1,0 +1,5 @@
+log,log_sha256,logged_successes,logged_missing_pairs,logged_extra_pairs,duplicate_success_lines,termination_confirmed
+figure7_bench_64.log,35d8ad330992fcf8c04a34598ded9dee73bfffed4ece859e55e74f03c2e0ddda,640,0,0,0,1
+figure7_bench_128.log,62383c3533248843e6bd5224e77c3967e97039d3f22cf3752890fa3a2f418330,640,0,0,0,1
+figure7_bench_256.log,a6d4fe9ae33a1ea804b8e2fec56fd65f4106bc832daf18882d00d38082ac827c,640,0,0,0,1
+figure7_remaining_280.log,ddd2d738f44eaa92e82b82787cbe9fba83fd69f5b25db0e51070c48b29a95076,5600,0,0,0,1

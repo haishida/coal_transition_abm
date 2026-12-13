@@ -1,0 +1,10 @@
+condition,seed,baseline_on_off,fixed_on_off
+pcf4.0_cr1.0_exc0.01,1,True,True
+pcf4.0_cr1.0_exc0.01,2,True,True
+pcf4.0_cr1.0_exc0.01,3,True,True
+pcf0.5_cr0.1_exc0.04,1,True,True
+pcf0.5_cr0.1_exc0.04,2,True,True
+pcf0.5_cr0.1_exc0.04,3,True,True
+pcf3.0_cr0.8_exc0.05,1,True,True
+pcf3.0_cr0.8_exc0.05,2,True,True
+pcf3.0_cr0.8_exc0.05,3,True,True

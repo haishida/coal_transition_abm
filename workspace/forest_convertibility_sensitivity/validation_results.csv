@@ -1,0 +1,27 @@
+test,experiment,seed,status,files,left,right
+unit,,,PASS,unit_validation.log,,
+legacy_v04,food_02,1,PASS,model.csv forest.csv,../Coal_Transition_ABM_Revision_v0_4_forest_regeneration/forest_regeneration_validation/replicates/food_02/1.00/01,gates/legacy/food_02/01/observed
+legacy_v04,food_02,2,PASS,model.csv forest.csv,../Coal_Transition_ABM_Revision_v0_4_forest_regeneration/forest_regeneration_validation/replicates/food_02/1.00/02,gates/legacy/food_02/02/observed
+legacy_v04,food_02,3,PASS,model.csv forest.csv,../Coal_Transition_ABM_Revision_v0_4_forest_regeneration/forest_regeneration_validation/replicates/food_02/1.00/03,gates/legacy/food_02/03/observed
+legacy_v04,food_06,1,PASS,model.csv forest.csv,../Coal_Transition_ABM_Revision_v0_4_forest_regeneration/forest_regeneration_validation/replicates/food_06/1.00/01,gates/legacy/food_06/01/observed
+legacy_v04,food_06,2,PASS,model.csv forest.csv,../Coal_Transition_ABM_Revision_v0_4_forest_regeneration/forest_regeneration_validation/replicates/food_06/1.00/02,gates/legacy/food_06/02/observed
+legacy_v04,food_06,3,PASS,model.csv forest.csv,../Coal_Transition_ABM_Revision_v0_4_forest_regeneration/forest_regeneration_validation/replicates/food_06/1.00/03,gates/legacy/food_06/03/observed
+legacy_v04,food_09,1,PASS,model.csv forest.csv,../Coal_Transition_ABM_Revision_v0_4_forest_regeneration/forest_regeneration_validation/replicates/food_09/1.00/01,gates/legacy/food_09/01/observed
+legacy_v04,food_09,2,PASS,model.csv forest.csv,../Coal_Transition_ABM_Revision_v0_4_forest_regeneration/forest_regeneration_validation/replicates/food_09/1.00/02,gates/legacy/food_09/02/observed
+legacy_v04,food_09,3,PASS,model.csv forest.csv,../Coal_Transition_ABM_Revision_v0_4_forest_regeneration/forest_regeneration_validation/replicates/food_09/1.00/03,gates/legacy/food_09/03/observed
+cr1_equivalence,food_02,1,PASS,model.csv forest.csv convertibility.csv initial_land.csv,gates/legacy/food_02/01/observed,gates/probabilistic/food_02/01/observed
+cr1_equivalence,food_02,2,PASS,model.csv forest.csv convertibility.csv initial_land.csv,gates/legacy/food_02/02/observed,gates/probabilistic/food_02/02/observed
+cr1_equivalence,food_02,3,PASS,model.csv forest.csv convertibility.csv initial_land.csv,gates/legacy/food_02/03/observed,gates/probabilistic/food_02/03/observed
+cr1_equivalence,food_03,1,PASS,model.csv forest.csv convertibility.csv initial_land.csv,gates/legacy/food_03/01/observed,gates/probabilistic/food_03/01/observed
+cr1_equivalence,food_03,2,PASS,model.csv forest.csv convertibility.csv initial_land.csv,gates/legacy/food_03/02/observed,gates/probabilistic/food_03/02/observed
+cr1_equivalence,food_03,3,PASS,model.csv forest.csv convertibility.csv initial_land.csv,gates/legacy/food_03/03/observed,gates/probabilistic/food_03/03/observed
+observation_legacy,food_06,1,PASS,model.csv,gates/legacy/food_06/01/observed,gates/legacy/food_06/01/unobserved
+observation_probabilistic,food_06,1,PASS,model.csv,gates/probabilistic/food_06/01/observed,gates/probabilistic/food_06/01/unobserved
+observation_legacy,food_06,2,PASS,model.csv,gates/legacy/food_06/02/observed,gates/legacy/food_06/02/unobserved
+observation_probabilistic,food_06,2,PASS,model.csv,gates/probabilistic/food_06/02/observed,gates/probabilistic/food_06/02/unobserved
+observation_legacy,food_09,1,PASS,model.csv,gates/legacy/food_09/01/observed,gates/legacy/food_09/01/unobserved
+observation_probabilistic,food_09,1,PASS,model.csv,gates/probabilistic/food_09/01/observed,gates/probabilistic/food_09/01/unobserved
+observation_legacy,food_09,2,PASS,model.csv,gates/legacy/food_09/02/observed,gates/legacy/food_09/02/unobserved
+observation_probabilistic,food_09,2,PASS,model.csv,gates/probabilistic/food_09/02/observed,gates/probabilistic/food_09/02/unobserved
+serial_repeat,food_06,1,PASS,model.csv forest.csv convertibility.csv initial_land.csv,gates/probabilistic/food_06/01/observed,serial_check/probabilistic/food_06/01/observed
+serial_repeat,food_09,2,PASS,model.csv forest.csv convertibility.csv initial_land.csv,gates/probabilistic/food_09/02/observed,serial_check/probabilistic/food_09/02/observed

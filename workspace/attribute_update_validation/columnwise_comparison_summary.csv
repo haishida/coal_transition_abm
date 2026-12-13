@@ -1,0 +1,13 @@
+column,compared,differing,max_abs
+Step,240,0,0
+Population,240,0,0
+Annual_coal_production,240,0,0
+Coal_share,240,0,0
+Coal_favor_share,240,0,0
+Average_coal_ratio,240,0,0
+Average_coal_cost,240,0,0
+Average_wood_cost,240,0,0
+Average_coal_mileage,240,0,0
+Average_wood_mileage,240,0,0
+Cumulative_coal_production,240,0,0
+Coal_extraction_cost,240,0,0

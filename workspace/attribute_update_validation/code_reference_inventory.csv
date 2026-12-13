@@ -1,0 +1,14 @@
+file,function,lines,finding
+agents.py,Human.cultivate,149–163,Noneで終了。Farmは所有設定と呼び出し。耕作可能なForestは型と所有を変え、メソッド参照のみ。
+agents.py,Field.type,570–576,_typeだけ更新。土地型索引や属性更新を呼ばない。
+agents.py,_neighbor_fields / neighbor_*,45–75,キャッシュ対象は位置・半径別のField集合。候補は毎回型と在庫で選別。
+model.py,FossilModel.__init__,75–108,初期配置で転換。初期統計の後、更新Step 0でFieldを更新。
+model.py,FossilModel.put_mine_with_agents,155–180,導入Step 30で強制Forestから転換。直後にField.step_01。
+model.py,FossilModel.step,202–229,Field更新、全Human食料、全Human燃料、全Human出生、Field在庫と履歴、期末記録。
+agents.py,Human.off_spring / set_target_cell / fight,360–489,型、適性、所有者、居住者エネルギーで候補選択と競争。後継が既存Farmを耕作すると属性更新。
+agents.py,Field.update_attribute,596–617,Farm分岐の代入は潜在量・採取費・輸送費の3属性。
+agents.py,Field.step_02 / grow,"625–642,755–756",Farmの年間生産量をpotentialで計算。在庫はpotential_Foodで設定。
+agents.py,Field.step_03,"654–728,758–764",履歴、放棄、森林復帰、炭鉱周囲doll設定。転換後の3属性を参照しない。
+agents.py,Field.step_00 / step_01,730–753,単価の基礎値を更新後、型に従って属性を再設定。
+model.py,FossilModel.update_df / step,182–229,DataCollectorと標準DataFrameは土地型や年間食料生産量を記録しない。
+stats.py,stat_coal_extraction_cost,217–236,採取費用はMineのみに集計。

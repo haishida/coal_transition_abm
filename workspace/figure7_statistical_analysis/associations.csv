@@ -1,0 +1,16 @@
+response,predictor,spearman_rho
+t_halfwidth_pp,pcf,-0.23620772358224632
+t_halfwidth_pp,cr,-0.14294539389165425
+t_halfwidth_pp,exc,-0.35441832044271754
+t_halfwidth_pp,population_mean,0.13553600753600756
+t_halfwidth_pp,mean_pp,0.4931788211788212
+t_halfwidth_pp,replicate_sd_pp,1.0
+t_halfwidth_pp,within_run_step_sd_pp,0.8291294651294652
+t_halfwidth_pp,abs_mean,0.7844263004263005
+abs_mean,pcf,0.0011433315903048176
+abs_mean,cr,-0.25919737207843874
+abs_mean,exc,-0.16462286436015508
+abs_mean,population_mean,-0.2265940305940306
+abs_mean,mean_pp,0.21136789936789935
+abs_mean,replicate_sd_pp,0.7844263004263005
+abs_mean,within_run_step_sd_pp,0.98180448980449

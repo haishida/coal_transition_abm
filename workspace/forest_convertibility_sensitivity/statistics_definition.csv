@@ -1,0 +1,23 @@
+指標,定義,時点・欠測
+coal_share,非dollの薪と石炭の期末合計に対する石炭の比率,分母0なら未定義
+coal_share_actual,全調達者の実測総調達に対する石炭の比率,調達時点で死亡者を含む・分母0なら未定義
+population_non_doll,期末の非dollのnumの和,更新後
+population_doll,期末のdollのnumの和,更新後・旧反復では全人口との差
+population_all,期末の全Humanのnumの和,更新後
+wood_actual / coal_actual,全Humanの薪または石炭の調達量,調達時点・後で死亡した者とdollを含む
+fuel_actual,薪と石炭の実調達量の和,調達時点
+wood_stock,Forestの薪在庫合計,更新後
+farm / forest / waste,型別Field数,更新後
+convertible_forest / nonconvertible_forest,Forestのcultivable別件数,更新後
+realized_cr,転換可能森林数÷全Forest数,更新後・分母0なら未定義
+K,転換可能なForest＋Farm＋適性Trueで再生可能なWaste,初期および更新後・炭鉱時に直後も記録
+regenerations,Waste→Forestのイベント数,ステップ別
+cumulative_regenerations,Step 0からの再生イベントの累積,更新後
+cultivability_loss,再生時にTrue→Falseになったセル数,ステップ別
+cumulative_cultivability_loss,Step 0からの適性喪失数の累積,更新後
+mine_cultivability_changes,導入で適性フラグを変えたセル数,導入時に集計・他ステップは0
+mine_K_delta,Kの炭鉱導入直後と直前との差,導入時だけ
+reappearance_at_introduction,Step 29の全人口0かつStep 30末に正のdoll人口,更新後・瞬間的な導入数を別途記録する定義ではない
+terminal_time_mean,更新Step 600〜799の有効時点の等重み平均,欠測のみならその反復を集計対象外
+paired_difference,同条件・同シードでprobabilisticからlegacyを引いた差,いずれかが欠測なら対応差も欠測
+ci95,反復平均または対応差を単位とした両側Student t区間,有効反復が2件未満なら未定義

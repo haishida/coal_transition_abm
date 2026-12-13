@@ -1,0 +1,7 @@
+experiment,cultivable_rate,fuel_needs_pc,ex_cost_Coal,mutant_rate
+E1_low_no_mut,1.0,4.0,0.01,0.0
+E2_low_baseline,1.0,4.0,0.01,0.05
+E3_mid_no_mut,1.0,4.0,0.05,0.0
+E4_mid_baseline,1.0,4.0,0.05,0.05
+E5_high_no_mut,1.0,4.0,0.10,0.0
+E6_high_baseline,1.0,4.0,0.10,0.05

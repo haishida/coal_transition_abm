@@ -1,0 +1,4 @@
+plan,simulations,updates,reference_batch_hours,unique_conditions
+comprehensive,9470,13888000,3.744603043735225,64
+minimal,120,192000,0.051768705673758866,6
+standard,2010,2832000,0.7635884086879432,32

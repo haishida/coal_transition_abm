@@ -1,0 +1,10 @@
+mode,case,before_type,before_size,old_resident,old_removed,new_doll,after_size,food,num,food_surplus,demand,wood,coal,coal_ex_cost,removed_zero_food,death_fuel_shortage,reproduction_probability,after_stock_update
+false,ordinary_forest,Forest,1.0,False,False,True,1.0,1.0,1.0,0.23,4.0,0,4.0,0.05,False,False,0.010000000000000009,1.0
+false,ordinary_farm,Farm,1.0,True,True,True,1.0,1.0,1.0,0.23,4.0,0,4.0,0.05,False,False,0.010000000000000009,1.0
+false,waste,Waste,0.0,False,False,True,0.0,0,0,0.0,0,0,0,0.05,True,False,,1.0
+false,newly_restored_forest,Forest,0.0,False,False,True,0.0,0,0,0.0,0,0,0,0.05,True,False,,1.0
+false,depleted_075,Forest,0.75,False,False,True,0.75,0.75,0.75,0.1725,3.0,0,3.0,0.05,False,False,0.009999999999999972,1.0
+false,depleted_050,Forest,0.5,False,False,True,0.5,0.5,0.5,0.115,2.0,0,2.0,0.05,False,False,0.010000000000000009,1.0
+false,depleted_010,Forest,0.1,False,False,True,0.1,0.1,0.1,0.023,0.4,0,0.4,0.05,False,False,0.009999999999999974,1.0
+false,expensive_coal,Forest,1.0,False,False,True,1.0,1.0,1.0,0.23,4.0,0,2.1904761904761907,0.1,False,True,,1.0
+false,nondefault_food_capacity,Forest,0.5,False,False,True,0.5,0.5,0.5,0.115,2.0,0,2.0,0.05,False,False,0.010000000000000009,1.25

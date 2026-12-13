@@ -1,0 +1,9 @@
+member,bytes,sha256,license,attribution,rights_and_disclosure_basis
+D3-005-conditions.csv,4000,8985d0fc1fa5d71d8f13ff3c47ad98a8ef9e2dea0455e15d16b521087d4e450d,CC BY 4.0,Hazuki Ishida,Author-provided experiment settings
+DATA-ACCESS.md,1233,7ca68b29c3f2b9414c64552c81c6ddbea2bb1fcc84fde2e4bafe7446fd8155c8,Author-authorized redistribution with this dataset; no additional license assigned,Hazuki Ishida,Author-authorized data access documentation
+HYS-001-design.txt,73657,a893170cca4525cf83efaa5ced8fca2b58baffd2e80a42bc16159ec00a97ce6c,CC BY 4.0,Hazuki Ishida,Author-provided experimental design
+analysis-data-dictionary.md,1476,2b788830e9fd59008efd9c92e41331198b3a7fc7e73eb9a5b744e0cf4357d052,CC BY 4.0,Hazuki Ishida,Author-provided analysis data dictionary
+f7-replicate-statistics.csv,69192957,e1dd01c0d17ea9ba904c4f37e1e65a194e32af5adb6ceed655bb702d0e13c344,CC BY 4.0,Hazuki Ishida,Derived research data with documented provenance
+hys-data-dictionary.md,3789,763cea454059fa4abcc12aadc17924b45337671d4806979c3dfea1e63e499635,CC BY 4.0,Hazuki Ishida,Author-provided data dictionary
+member-inventory.csv,18995184,e7629e31ce004b7925a5eec90c4ebeafec48dcafed004f6224f5f119bd63d645,Author-authorized redistribution with this dataset; no additional license assigned,Hazuki Ishida,Public-facing trajectory inventory
+trajectory-archives.csv,3115,977d6c285b4d239eacf1a08d5b324b6ac31ec4523d138c201eabd60eca419e34,Author-authorized redistribution with this dataset; no additional license assigned,Hazuki Ishida,Public-facing archive inventory

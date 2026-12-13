@@ -1,0 +1,2 @@
+model,file,line,expression,matches_local_method
+Coal_Transition_ABM_Revision_v0_2,agents.py,163,a.update_attribute,True

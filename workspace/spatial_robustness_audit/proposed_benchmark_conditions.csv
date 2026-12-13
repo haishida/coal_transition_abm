@@ -1,0 +1,7 @@
+condition,population_reference,width,height,mine_position,neighbor_radius,steps,seed,workers,observation,metrics
+food_03,high,21,21,"[10, 10]",10,800,1,1,ON,wall_s; CPU_s; max_RSS; cache_entries; CSV_bytes; births; fuel_operations
+food_06,low,21,21,"[10, 10]",10,800,1,1,ON,wall_s; CPU_s; max_RSS; cache_entries; CSV_bytes; births; fuel_operations
+food_03,high,41,41,"[20, 20]",10,800,1,1,ON,wall_s; CPU_s; max_RSS; cache_entries; CSV_bytes; births; fuel_operations
+food_06,low,41,41,"[20, 20]",10,800,1,1,ON,wall_s; CPU_s; max_RSS; cache_entries; CSV_bytes; births; fuel_operations
+food_03,high,41,41,"[20, 20]",20,800,1,1,ON,wall_s; CPU_s; max_RSS; cache_entries; CSV_bytes; births; fuel_operations
+food_06,low,41,41,"[20, 20]",20,800,1,1,ON,wall_s; CPU_s; max_RSS; cache_entries; CSV_bytes; births; fuel_operations

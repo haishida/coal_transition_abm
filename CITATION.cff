@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Cite the software and data versions used. See the README for file-specific licensing and the data citation."
+type: software
+title: "Conditions for Coal Dependence in Preindustrial Societies: An Agent-Based Analysis of the Fuelwood-to-Coal Transition — revision reproducibility package"
+authors:
+  - family-names: Ishida
+    given-names: Hazuki

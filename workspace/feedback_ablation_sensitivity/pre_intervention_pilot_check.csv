@@ -1,0 +1,361 @@
+arm,condition,seed,step_0_initial_and_updates_0_to_29,step_30_rng
+B,food_01,1,PASS,representative gate only
+B,food_01,2,PASS,representative gate only
+B,food_01,3,PASS,representative gate only
+B,food_01,4,PASS,representative gate only
+B,food_01,5,PASS,representative gate only
+B,food_01,6,PASS,representative gate only
+B,food_01,7,PASS,representative gate only
+B,food_01,8,PASS,representative gate only
+B,food_01,9,PASS,representative gate only
+B,food_01,10,PASS,representative gate only
+B,food_01,11,PASS,representative gate only
+B,food_01,12,PASS,representative gate only
+B,food_01,13,PASS,representative gate only
+B,food_01,14,PASS,representative gate only
+B,food_01,15,PASS,representative gate only
+B,food_01,16,PASS,representative gate only
+B,food_01,17,PASS,representative gate only
+B,food_01,18,PASS,representative gate only
+B,food_01,19,PASS,representative gate only
+B,food_01,20,PASS,representative gate only
+C,food_01,1,PASS,PASS
+C,food_01,2,PASS,PASS
+C,food_01,3,PASS,PASS
+C,food_01,4,PASS,PASS
+C,food_01,5,PASS,PASS
+C,food_01,6,PASS,PASS
+C,food_01,7,PASS,PASS
+C,food_01,8,PASS,PASS
+C,food_01,9,PASS,PASS
+C,food_01,10,PASS,PASS
+C,food_01,11,PASS,PASS
+C,food_01,12,PASS,PASS
+C,food_01,13,PASS,PASS
+C,food_01,14,PASS,PASS
+C,food_01,15,PASS,PASS
+C,food_01,16,PASS,PASS
+C,food_01,17,PASS,PASS
+C,food_01,18,PASS,PASS
+C,food_01,19,PASS,PASS
+C,food_01,20,PASS,PASS
+D,food_01,1,PASS,representative gate only
+D,food_01,2,PASS,representative gate only
+D,food_01,3,PASS,representative gate only
+D,food_01,4,PASS,representative gate only
+D,food_01,5,PASS,representative gate only
+D,food_01,6,PASS,representative gate only
+D,food_01,7,PASS,representative gate only
+D,food_01,8,PASS,representative gate only
+D,food_01,9,PASS,representative gate only
+D,food_01,10,PASS,representative gate only
+D,food_01,11,PASS,representative gate only
+D,food_01,12,PASS,representative gate only
+D,food_01,13,PASS,representative gate only
+D,food_01,14,PASS,representative gate only
+D,food_01,15,PASS,representative gate only
+D,food_01,16,PASS,representative gate only
+D,food_01,17,PASS,representative gate only
+D,food_01,18,PASS,representative gate only
+D,food_01,19,PASS,representative gate only
+D,food_01,20,PASS,representative gate only
+B,food_03,1,PASS,representative gate only
+B,food_03,2,PASS,representative gate only
+B,food_03,3,PASS,representative gate only
+B,food_03,4,PASS,representative gate only
+B,food_03,5,PASS,representative gate only
+B,food_03,6,PASS,representative gate only
+B,food_03,7,PASS,representative gate only
+B,food_03,8,PASS,representative gate only
+B,food_03,9,PASS,representative gate only
+B,food_03,10,PASS,representative gate only
+B,food_03,11,PASS,representative gate only
+B,food_03,12,PASS,representative gate only
+B,food_03,13,PASS,representative gate only
+B,food_03,14,PASS,representative gate only
+B,food_03,15,PASS,representative gate only
+B,food_03,16,PASS,representative gate only
+B,food_03,17,PASS,representative gate only
+B,food_03,18,PASS,representative gate only
+B,food_03,19,PASS,representative gate only
+B,food_03,20,PASS,representative gate only
+C,food_03,1,PASS,PASS
+C,food_03,2,PASS,PASS
+C,food_03,3,PASS,PASS
+C,food_03,4,PASS,PASS
+C,food_03,5,PASS,PASS
+C,food_03,6,PASS,PASS
+C,food_03,7,PASS,PASS
+C,food_03,8,PASS,PASS
+C,food_03,9,PASS,PASS
+C,food_03,10,PASS,PASS
+C,food_03,11,PASS,PASS
+C,food_03,12,PASS,PASS
+C,food_03,13,PASS,PASS
+C,food_03,14,PASS,PASS
+C,food_03,15,PASS,PASS
+C,food_03,16,PASS,PASS
+C,food_03,17,PASS,PASS
+C,food_03,18,PASS,PASS
+C,food_03,19,PASS,PASS
+C,food_03,20,PASS,PASS
+D,food_03,1,PASS,representative gate only
+D,food_03,2,PASS,representative gate only
+D,food_03,3,PASS,representative gate only
+D,food_03,4,PASS,representative gate only
+D,food_03,5,PASS,representative gate only
+D,food_03,6,PASS,representative gate only
+D,food_03,7,PASS,representative gate only
+D,food_03,8,PASS,representative gate only
+D,food_03,9,PASS,representative gate only
+D,food_03,10,PASS,representative gate only
+D,food_03,11,PASS,representative gate only
+D,food_03,12,PASS,representative gate only
+D,food_03,13,PASS,representative gate only
+D,food_03,14,PASS,representative gate only
+D,food_03,15,PASS,representative gate only
+D,food_03,16,PASS,representative gate only
+D,food_03,17,PASS,representative gate only
+D,food_03,18,PASS,representative gate only
+D,food_03,19,PASS,representative gate only
+D,food_03,20,PASS,representative gate only
+B,food_06,1,PASS,representative gate only
+B,food_06,2,PASS,representative gate only
+B,food_06,3,PASS,representative gate only
+B,food_06,4,PASS,representative gate only
+B,food_06,5,PASS,representative gate only
+B,food_06,6,PASS,representative gate only
+B,food_06,7,PASS,representative gate only
+B,food_06,8,PASS,representative gate only
+B,food_06,9,PASS,representative gate only
+B,food_06,10,PASS,representative gate only
+B,food_06,11,PASS,representative gate only
+B,food_06,12,PASS,representative gate only
+B,food_06,13,PASS,representative gate only
+B,food_06,14,PASS,representative gate only
+B,food_06,15,PASS,representative gate only
+B,food_06,16,PASS,representative gate only
+B,food_06,17,PASS,representative gate only
+B,food_06,18,PASS,representative gate only
+B,food_06,19,PASS,representative gate only
+B,food_06,20,PASS,representative gate only
+C,food_06,1,PASS,PASS
+C,food_06,2,PASS,PASS
+C,food_06,3,PASS,PASS
+C,food_06,4,PASS,PASS
+C,food_06,5,PASS,PASS
+C,food_06,6,PASS,PASS
+C,food_06,7,PASS,PASS
+C,food_06,8,PASS,PASS
+C,food_06,9,PASS,PASS
+C,food_06,10,PASS,PASS
+C,food_06,11,PASS,PASS
+C,food_06,12,PASS,PASS
+C,food_06,13,PASS,PASS
+C,food_06,14,PASS,PASS
+C,food_06,15,PASS,PASS
+C,food_06,16,PASS,PASS
+C,food_06,17,PASS,PASS
+C,food_06,18,PASS,PASS
+C,food_06,19,PASS,PASS
+C,food_06,20,PASS,PASS
+D,food_06,1,PASS,representative gate only
+D,food_06,2,PASS,representative gate only
+D,food_06,3,PASS,representative gate only
+D,food_06,4,PASS,representative gate only
+D,food_06,5,PASS,representative gate only
+D,food_06,6,PASS,representative gate only
+D,food_06,7,PASS,representative gate only
+D,food_06,8,PASS,representative gate only
+D,food_06,9,PASS,representative gate only
+D,food_06,10,PASS,representative gate only
+D,food_06,11,PASS,representative gate only
+D,food_06,12,PASS,representative gate only
+D,food_06,13,PASS,representative gate only
+D,food_06,14,PASS,representative gate only
+D,food_06,15,PASS,representative gate only
+D,food_06,16,PASS,representative gate only
+D,food_06,17,PASS,representative gate only
+D,food_06,18,PASS,representative gate only
+D,food_06,19,PASS,representative gate only
+D,food_06,20,PASS,representative gate only
+B,food_07,1,PASS,representative gate only
+B,food_07,2,PASS,representative gate only
+B,food_07,3,PASS,representative gate only
+B,food_07,4,PASS,representative gate only
+B,food_07,5,PASS,representative gate only
+B,food_07,6,PASS,representative gate only
+B,food_07,7,PASS,representative gate only
+B,food_07,8,PASS,representative gate only
+B,food_07,9,PASS,representative gate only
+B,food_07,10,PASS,representative gate only
+B,food_07,11,PASS,representative gate only
+B,food_07,12,PASS,representative gate only
+B,food_07,13,PASS,representative gate only
+B,food_07,14,PASS,representative gate only
+B,food_07,15,PASS,representative gate only
+B,food_07,16,PASS,representative gate only
+B,food_07,17,PASS,representative gate only
+B,food_07,18,PASS,representative gate only
+B,food_07,19,PASS,representative gate only
+B,food_07,20,PASS,representative gate only
+C,food_07,1,PASS,PASS
+C,food_07,2,PASS,PASS
+C,food_07,3,PASS,PASS
+C,food_07,4,PASS,PASS
+C,food_07,5,PASS,PASS
+C,food_07,6,PASS,PASS
+C,food_07,7,PASS,PASS
+C,food_07,8,PASS,PASS
+C,food_07,9,PASS,PASS
+C,food_07,10,PASS,PASS
+C,food_07,11,PASS,PASS
+C,food_07,12,PASS,PASS
+C,food_07,13,PASS,PASS
+C,food_07,14,PASS,PASS
+C,food_07,15,PASS,PASS
+C,food_07,16,PASS,PASS
+C,food_07,17,PASS,PASS
+C,food_07,18,PASS,PASS
+C,food_07,19,PASS,PASS
+C,food_07,20,PASS,PASS
+D,food_07,1,PASS,representative gate only
+D,food_07,2,PASS,representative gate only
+D,food_07,3,PASS,representative gate only
+D,food_07,4,PASS,representative gate only
+D,food_07,5,PASS,representative gate only
+D,food_07,6,PASS,representative gate only
+D,food_07,7,PASS,representative gate only
+D,food_07,8,PASS,representative gate only
+D,food_07,9,PASS,representative gate only
+D,food_07,10,PASS,representative gate only
+D,food_07,11,PASS,representative gate only
+D,food_07,12,PASS,representative gate only
+D,food_07,13,PASS,representative gate only
+D,food_07,14,PASS,representative gate only
+D,food_07,15,PASS,representative gate only
+D,food_07,16,PASS,representative gate only
+D,food_07,17,PASS,representative gate only
+D,food_07,18,PASS,representative gate only
+D,food_07,19,PASS,representative gate only
+D,food_07,20,PASS,representative gate only
+B,food_09,1,PASS,representative gate only
+B,food_09,2,PASS,representative gate only
+B,food_09,3,PASS,representative gate only
+B,food_09,4,PASS,representative gate only
+B,food_09,5,PASS,representative gate only
+B,food_09,6,PASS,representative gate only
+B,food_09,7,PASS,representative gate only
+B,food_09,8,PASS,representative gate only
+B,food_09,9,PASS,representative gate only
+B,food_09,10,PASS,representative gate only
+B,food_09,11,PASS,representative gate only
+B,food_09,12,PASS,representative gate only
+B,food_09,13,PASS,representative gate only
+B,food_09,14,PASS,representative gate only
+B,food_09,15,PASS,representative gate only
+B,food_09,16,PASS,representative gate only
+B,food_09,17,PASS,representative gate only
+B,food_09,18,PASS,representative gate only
+B,food_09,19,PASS,representative gate only
+B,food_09,20,PASS,representative gate only
+C,food_09,1,PASS,PASS
+C,food_09,2,PASS,PASS
+C,food_09,3,PASS,PASS
+C,food_09,4,PASS,PASS
+C,food_09,5,PASS,PASS
+C,food_09,6,PASS,PASS
+C,food_09,7,PASS,PASS
+C,food_09,8,PASS,PASS
+C,food_09,9,PASS,PASS
+C,food_09,10,PASS,PASS
+C,food_09,11,PASS,PASS
+C,food_09,12,PASS,PASS
+C,food_09,13,PASS,PASS
+C,food_09,14,PASS,PASS
+C,food_09,15,PASS,PASS
+C,food_09,16,PASS,PASS
+C,food_09,17,PASS,PASS
+C,food_09,18,PASS,PASS
+C,food_09,19,PASS,PASS
+C,food_09,20,PASS,PASS
+D,food_09,1,PASS,representative gate only
+D,food_09,2,PASS,representative gate only
+D,food_09,3,PASS,representative gate only
+D,food_09,4,PASS,representative gate only
+D,food_09,5,PASS,representative gate only
+D,food_09,6,PASS,representative gate only
+D,food_09,7,PASS,representative gate only
+D,food_09,8,PASS,representative gate only
+D,food_09,9,PASS,representative gate only
+D,food_09,10,PASS,representative gate only
+D,food_09,11,PASS,representative gate only
+D,food_09,12,PASS,representative gate only
+D,food_09,13,PASS,representative gate only
+D,food_09,14,PASS,representative gate only
+D,food_09,15,PASS,representative gate only
+D,food_09,16,PASS,representative gate only
+D,food_09,17,PASS,representative gate only
+D,food_09,18,PASS,representative gate only
+D,food_09,19,PASS,representative gate only
+D,food_09,20,PASS,representative gate only
+B,food_12,1,PASS,representative gate only
+B,food_12,2,PASS,representative gate only
+B,food_12,3,PASS,representative gate only
+B,food_12,4,PASS,representative gate only
+B,food_12,5,PASS,representative gate only
+B,food_12,6,PASS,representative gate only
+B,food_12,7,PASS,representative gate only
+B,food_12,8,PASS,representative gate only
+B,food_12,9,PASS,representative gate only
+B,food_12,10,PASS,representative gate only
+B,food_12,11,PASS,representative gate only
+B,food_12,12,PASS,representative gate only
+B,food_12,13,PASS,representative gate only
+B,food_12,14,PASS,representative gate only
+B,food_12,15,PASS,representative gate only
+B,food_12,16,PASS,representative gate only
+B,food_12,17,PASS,representative gate only
+B,food_12,18,PASS,representative gate only
+B,food_12,19,PASS,representative gate only
+B,food_12,20,PASS,representative gate only
+C,food_12,1,PASS,PASS
+C,food_12,2,PASS,PASS
+C,food_12,3,PASS,PASS
+C,food_12,4,PASS,PASS
+C,food_12,5,PASS,PASS
+C,food_12,6,PASS,PASS
+C,food_12,7,PASS,PASS
+C,food_12,8,PASS,PASS
+C,food_12,9,PASS,PASS
+C,food_12,10,PASS,PASS
+C,food_12,11,PASS,PASS
+C,food_12,12,PASS,PASS
+C,food_12,13,PASS,PASS
+C,food_12,14,PASS,PASS
+C,food_12,15,PASS,PASS
+C,food_12,16,PASS,PASS
+C,food_12,17,PASS,PASS
+C,food_12,18,PASS,PASS
+C,food_12,19,PASS,PASS
+C,food_12,20,PASS,PASS
+D,food_12,1,PASS,representative gate only
+D,food_12,2,PASS,representative gate only
+D,food_12,3,PASS,representative gate only
+D,food_12,4,PASS,representative gate only
+D,food_12,5,PASS,representative gate only
+D,food_12,6,PASS,representative gate only
+D,food_12,7,PASS,representative gate only
+D,food_12,8,PASS,representative gate only
+D,food_12,9,PASS,representative gate only
+D,food_12,10,PASS,representative gate only
+D,food_12,11,PASS,representative gate only
+D,food_12,12,PASS,representative gate only
+D,food_12,13,PASS,representative gate only
+D,food_12,14,PASS,representative gate only
+D,food_12,15,PASS,representative gate only
+D,food_12,16,PASS,representative gate only
+D,food_12,17,PASS,representative gate only
+D,food_12,18,PASS,representative gate only
+D,food_12,19,PASS,representative gate only
+D,food_12,20,PASS,representative gate only

@@ -1,0 +1,10 @@
+condition,label,seed,byte_equal,numeric_equal,differing_columns,details
+pcf4.0_cr1.0_exc0.01,food_03,1,True,True,,[]
+pcf4.0_cr1.0_exc0.01,food_03,2,True,True,,[]
+pcf4.0_cr1.0_exc0.01,food_03,3,True,True,,[]
+pcf0.5_cr0.1_exc0.04,food_06,1,True,True,,[]
+pcf0.5_cr0.1_exc0.04,food_06,2,True,True,,[]
+pcf0.5_cr0.1_exc0.04,food_06,3,True,True,,[]
+pcf3.0_cr0.8_exc0.05,food_09,1,True,True,,[]
+pcf3.0_cr0.8_exc0.05,food_09,2,True,True,,[]
+pcf3.0_cr0.8_exc0.05,food_09,3,True,True,,[]

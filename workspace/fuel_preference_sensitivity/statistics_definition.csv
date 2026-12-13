@@ -1,0 +1,21 @@
+metric,definition,available_groups
+coal_share_pp,期末非dollの残存住民の石炭実量÷総実量×100。分母ゼロは未定義,A/B/C
+all_activity_coal_share_pp,死亡・繁殖・期末doll指定より前の各個体の調達を合算。石炭実量÷総実量×100、分母ゼロは未定義,A/B/C
+non_doll_activity_coal_share_pp,調達時点で非dollだった個体の活動量の比。調達後に死亡した個体も含む。分母ゼロは未定義,A/B/C
+"population_all, population_non_doll, population_doll",期末全住民のnum合計、非dollのnum合計、両者の差,A/B/C
+"farm, forest, waste, stock",期末の耕地・森林・荒廃セル数、森林薪在庫の総量,A/B/C
+"wood, coal, total, unmet","調達時点全個体の薪・石炭・合算・不足のFU。個体の不足はmax(0,目標総量−実量)",A/B/C
+"wood_end_non_doll, coal_end_non_doll",期末非dollの薪・石炭取得量,A/B/C
+"wood_cost, coal_cost",全調達の燃料別採取費と輸送費の合計（MEU）,A/B/C
+"wood_only, coal_only, mixed, mixed_fraction",調達時点の全個体。実効目標石炭比率F×rが0、1、または0より大かつ1未満。混合割合の分母は調達時個体数,B/C
+"coal_eligible, coal_buyers",coal_favor=Trueの調達参加数と石炭取得量が正の参加数,B/C
+"mean_eligible_ratio, ratio_bin_*",coal_favor=Trueの比率平均と区間別個体数。区間は左閉右開、最終区間は1を含む,B/C
+"births, mutations, attribute_changes, effective_preference_changes","成立出生、分岐進入、(flag,ratio)変化、F×r変化の回数。変異しない出生とStep30の配置は変更回数に含めない",B/C
+"budget_before, budget_after, wood_target, coal_target",全調達個体の調達直前・直後のMEUと燃料別目標FUの総和,B/C
+"mixed_budget_before, mixed_budget_after, mixed_wood, mixed_coal, mixed_unmet",混合選好個体に限定した総量,B/C
+mixed_later_budget_limited,後順位燃料未達かつ近傍に取得可能型の正在庫が残り、予算が1e-11以下の混合個体数,B/C
+mixed_later_supply_limited,後順位未達かつ半径内の残在庫合計が不足量を下回る混合個体数。予算制約との重複あり,B/C
+mixed_later_first_cost_and_budget_limited,後順位予算制約のうち先順位費用が正の件数。介入なしの反実仮想取得量は推定していない,B/C
+mixed_later_unmet,混合個体の後順位燃料の未充足FU,B/C
+extinction,期末人口0と正から0の遷移を別計上。29ゼロ・30正を導入時再出現と定義。31以降の再出現は別記録,A/B/C
+means and differences,Step600–799の定義済み値の算術平均。反復等重み。対応差は有効な両反復、95% Student t区間,A/B/C

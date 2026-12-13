@@ -1,0 +1,7 @@
+condition,group,first_cost_based_step,step_30_activations,step_30_cost_based_calls,step_30_actual_coal
+food_01,A,,127,0,0.0
+food_01,B,30,127,127,65.0
+food_06,A,,29,0,0.0
+food_06,B,30,29,29,0
+food_12,A,,145,0,1.4590924113304993
+food_12,B,30,145,145,24.36589743589744

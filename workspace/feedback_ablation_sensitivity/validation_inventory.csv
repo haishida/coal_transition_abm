@@ -1,0 +1,7 @@
+test,status,detail
+Controlled beta cases and invalid parameters,PASS,beta fixtures and parameter validation PASS
+Existing A provenance,PASS,"120/120 configuration, manifest, Python/NumPy/Mesa seed, hashes"
+Compatibility v0.5 legacy/off and coal_only/off,PASS,"9 each, full 800 updates; coal_only common outputs and corrected ratios"
+Pre-intervention and observation ON/OFF,PASS,"A–D × 3 conditions × seed 1; initial, all updates 0–29, Step 30 pre-event and RNG"
+"Cap, land, stock, no_coal and activity shares",PASS,All traced updates with live transition assertions; at least one genuinely binding case
+"Independent rerun, serial/parallel, and resume",PASS,Deterministic outputs identical; completed checkpoint re-verified without rewrite

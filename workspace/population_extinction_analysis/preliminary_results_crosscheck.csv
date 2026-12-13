@@ -1,0 +1,12 @@
+metric,prior,raw_observed,raw_valid,archived_summary_recomputed,archived_summary_valid,archived_minus_prior
+comparisons,2160.0,2160,2160,2160,2160,0.0
+terminal_all_zero,100.0,100,2160,100,2160,0.0
+pre_introduction_all_zero,106.0,106,2160,106,2160,0.0
+positive_at_or_after_intro_after_pre_zero,103.0,103,2160,103,2160,0.0
+terminal_non_doll_zero,123.0,123,2160,123,2160,0.0
+ever_non_doll_zero,,140,2160,140,2160,
+food_02_beta_0.05_terminal_all_zero,20.0,20,2160,20,2160,0.0
+food_03_beta_0.05_terminal_all_zero,20.0,20,2160,20,2160,0.0
+food_09_beta_0.05_terminal_all_zero,20.0,20,2160,20,2160,0.0
+food_10_beta_0.05_terminal_all_zero,20.0,20,2160,20,2160,0.0
+food_11_beta_0.05_terminal_all_zero,20.0,20,2160,20,2160,0.0

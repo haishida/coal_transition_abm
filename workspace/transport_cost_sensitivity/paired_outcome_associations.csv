@@ -1,0 +1,13 @@
+condition,contrast,outcome,n,spearman
+trans_01,B-C,Population,100,0.936348443893935
+trans_01,B-C,Annual_coal_production,100,0.9335373537353733
+trans_02,B-C,Population,100,0.8350655273992003
+trans_02,B-C,Annual_coal_production,100,0.9452745274527451
+trans_03,B-C,Population,100,0.7415292759501659
+trans_03,B-C,Annual_coal_production,100,0.9095829582958294
+trans_04,B-C,Population,100,0.828022802280228
+trans_04,B-C,Annual_coal_production,100,0.8432043204320431
+trans_05,B-C,Population,100,0.6381998199819982
+trans_05,B-C,Annual_coal_production,100,0.6277227722772277
+trans_06,B-C,Population,100,0.9942153868489038
+trans_06,B-C,Annual_coal_production,100,0.9966276627662765

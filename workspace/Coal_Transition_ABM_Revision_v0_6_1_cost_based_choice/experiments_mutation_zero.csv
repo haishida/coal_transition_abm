@@ -1,0 +1,4 @@
+experiment,cultivable_rate,fuel_needs_pc,ex_cost_Coal,mutant_rate
+M0_exc001,1.0,4.0,0.01,0.0
+M0_exc005,1.0,4.0,0.05,0.0
+M0_exc010,1.0,4.0,0.10,0.0

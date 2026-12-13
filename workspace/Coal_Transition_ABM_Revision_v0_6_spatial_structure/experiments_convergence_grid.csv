@@ -1,0 +1,7 @@
+experiment,cultivable_rate,fuel_needs_pc,ex_cost_Coal
+C1_pcf1_cr02,0.2,1.0,0.01
+C2_pcf2_cr06,0.6,2.0,0.01
+C3_pcf3_cr04,0.4,3.0,0.01
+C4_pcf4_cr02,0.2,4.0,0.01
+C5_pcf2_cr10,1.0,2.0,0.01
+C6_pcf3_cr10,1.0,3.0,0.01

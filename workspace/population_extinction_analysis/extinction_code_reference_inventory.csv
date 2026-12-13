@@ -1,0 +1,22 @@
+version,file,function,lines,meaning
+v0.2 v0.4 v0.5 coal introduction,agents.py,Human.__init__,104–132,New Human.num zero and doll false
+v0.2 v0.4 v0.5 coal introduction,agents.py,Human.collect_eat_food,171–185,Population from food divided by metabo and budget calculation
+v0.2 v0.4 v0.5 coal introduction,agents.py,Human.collect_fuel and update_fuel_demand,191–219,Demand and fuel collection and exit
+v0.2 v0.4 v0.5 coal introduction,agents.py,Human.collect_wood and collect_coal,226–293,Sequential wood then coal with per-transaction debits
+v0.2 v0.4 v0.5 coal introduction,agents.py,Human.fuel_production_plan,313–353,Stock and demand and budget limits
+v0.2 v0.4 v0.5 coal introduction,agents.py,Human.off_spring,360–379,Conditional Human creation and preference transmission
+v0.2 v0.4 v0.5 coal introduction,agents.py,Human.dead_or_alive,385–402,Stochastic fuel-shortage exit and zero-demand exit
+v0.2 v0.4 v0.5 coal introduction,agents.py,Human.set_target_cell and fight,410–487,Target choice and removals in competition
+v0.2 v0.4 v0.5 coal introduction,stats.py,stat_population,8–23,Sum non-doll Human.num
+v0.2 v0.4 v0.5 coal introduction,stats.py,stat_coal_share,80–100,Non-doll end-state ratio and zero fallback
+v0.2,model.py,constructor and step,75–99 and 223,Initial and post-update collection
+v0.2,model.py,put_mine_with_agents,156–180,Legacy conversion removal and external Human creation
+v0.2,agents.py,Field.update_doll,720–726,Assign neighboring residents to doll
+v0.4,model.py,constructor and step,75–99 and 204–240,Initial and post-update collection
+v0.4,model.py,put_mine_with_agents,156–182,Legacy introduction with conditional initial food
+v0.4,agents.py,Field.update_doll,729–735,Assign neighboring residents to doll
+v0.4,forest_observation.py,ForestObserver.end,85–140,All and non-doll population volumes and fuel observations
+v0.5 coal introduction,model.py,constructor and step,76–100 and 205–247,Initial and post-update collection
+v0.5 coal introduction,model.py,put_mine and put_mine_with_agents,146–183,Coal-only and legacy introduction
+v0.5 coal introduction,agents.py,Field.step_03,767–774,Conditionally call update_doll in legacy
+v0.6 feedback ablation,model.py,step,218–240,No introduction branch for no_coal

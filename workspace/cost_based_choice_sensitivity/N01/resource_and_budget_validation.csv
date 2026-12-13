@@ -1,0 +1,14 @@
+case,stock_passed,balance_passed
+wood_cheaper,True,True
+coal_cheaper,True,True
+cheapest_stock_limited,True,True
+multiple_sources,True,True
+budget_limited,True,True
+zero_demand,True,True
+zero_budget,True,True
+zero_cost_zero_budget,True,True
+zero_stock,True,True
+equal_cost,True,True
+outside_radius,True,True
+prior_agent,True,True
+rounding_budget,True,True

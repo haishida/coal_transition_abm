@@ -1,0 +1,10 @@
+condition,group,pre_intro_zero,pre_intro_extinction,introduction_reappearance,after_intro_zero,after_intro_extinction,after_intro_reappearance,step799_all_zero,step799_non_doll_zero,step799_coal_undefined,step799_coal_defined_zero
+food_03,A,0,0,0,0,0,0,0,0,0,0
+food_03,B,0,0,0,0,0,0,0,0,0,0
+food_03,C,0,0,0,0,0,0,0,0,0,0
+food_06,A,0,0,0,0,0,0,0,0,0,0
+food_06,B,0,0,0,0,0,0,0,0,0,18
+food_06,C,0,0,0,0,0,0,0,0,0,0
+food_09,A,0,0,0,0,0,0,0,0,0,0
+food_09,B,0,0,0,0,0,0,0,0,0,0
+food_09,C,0,0,0,0,0,0,0,0,0,0

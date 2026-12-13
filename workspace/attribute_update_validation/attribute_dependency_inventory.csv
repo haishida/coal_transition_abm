@@ -1,0 +1,8 @@
+attribute,function,lines,category,finding
+potential,grow,634,3,出生による転換後に参照。年間食料生産量のみ。標準値1.0で一致。
+potential_Food,grow,635,2,期末食料在庫を直接設定。欠落による差なし。
+extraction_cost,collect_eat_food,171–185,1,Farm専用。全食料調達は出生以前。初期配置・炭鉱導入の転換後はField.step_01が先行。
+extraction_cost / transportation_cost,fuel_production_plan,313–353,1,通常の呼び出しはForest/Mineで選別済み。転換後は候補外。燃料フェーズも出生に先行。
+extraction_cost,stat_coal_extraction_cost,stats.py,3,期末に参照する採取費用はMineだけ。
+extraction_cost / transportation_cost,set_target_cell / fight,410–479,4,出生フェーズの土地競争では転換前単価を参照しない。
+transportation_cost,update_transportation_cost,730–739,4,有効値を読まず、木材・石炭の基礎単価だけを変更。

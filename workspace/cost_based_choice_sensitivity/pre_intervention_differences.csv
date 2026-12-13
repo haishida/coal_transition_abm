@@ -1,0 +1,16 @@
+condition,metric,mean_B_minus_A,max_absolute,step_29_A,step_29_B
+food_01,population_non_doll,0.3333333333333333,4.0,110.0,112.0
+food_01,humans,1.6333333333333333,11.0,127.0,128.0
+food_01,farm,1.6333333333333333,11.0,127.0,128.0
+food_01,forest,-1.5333333333333334,13.0,296.0,287.0
+food_01,all_activity_wood,-0.6477738571918242,11.000000000000057,282.0,281.0
+food_06,population_non_doll,0.6666666666666666,6.0,27.0,22.0
+food_06,humans,0.8,5.0,29.0,25.0
+food_06,farm,0.8,5.0,29.0,25.0
+food_06,forest,-1.1333333333333333,6.0,410.0,413.0
+food_06,all_activity_wood,0.5598229179444592,2.5,14.0,13.5
+food_12,population_non_doll,0.06666666666666667,6.0,126.0,132.0
+food_12,humans,-0.2,8.0,145.0,152.0
+food_12,farm,-0.2,8.0,145.0,152.0
+food_12,forest,0.5333333333333333,7.0,274.0,273.0
+food_12,all_activity_wood,0.6,8.0,257.0,264.0
