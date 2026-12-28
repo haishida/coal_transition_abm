@@ -1,0 +1,49 @@
+path,license,attribution
+01_Code_and_Environment/agents.py,MIT,Hazuki Ishida
+01_Code_and_Environment/experiment_runner.py,MIT,Hazuki Ishida
+01_Code_and_Environment/model.py,MIT,Hazuki Ishida
+01_Code_and_Environment/params.py,MIT,Hazuki Ishida
+01_Code_and_Environment/run_baseline.py,MIT,Hazuki Ishida
+01_Code_and_Environment/run_distance.py,MIT,Hazuki Ishida
+01_Code_and_Environment/run_worker.py,MIT,Hazuki Ishida
+01_Code_and_Environment/stats.py,MIT,Hazuki Ishida
+03_Job_Management/pilot_runs.csv,CC-BY-4.0,Hazuki Ishida
+03_Job_Management/production_batches_v01/batch_001.csv,CC-BY-4.0,Hazuki Ishida
+03_Job_Management/production_batches_v01/batch_002.csv,CC-BY-4.0,Hazuki Ishida
+03_Job_Management/production_batches_v01/batch_003.csv,CC-BY-4.0,Hazuki Ishida
+03_Job_Management/production_batches_v01/batch_004.csv,CC-BY-4.0,Hazuki Ishida
+03_Job_Management/production_batches_v01/batch_005.csv,CC-BY-4.0,Hazuki Ishida
+03_Job_Management/production_batches_v01/batch_006.csv,CC-BY-4.0,Hazuki Ishida
+03_Job_Management/production_batches_v01/batch_007.csv,CC-BY-4.0,Hazuki Ishida
+03_Job_Management/production_batches_v01/batch_008.csv,CC-BY-4.0,Hazuki Ishida
+03_Job_Management/run_production_batch.py,MIT,Hazuki Ishida
+LICENSE,MIT notice,Hazuki Ishida
+LICENSE-data-CC-BY-4.0.md,Author documentation or configuration,Hazuki Ishida
+README.md,Author documentation or configuration,Hazuki Ishida
+analysis/compare_baseline.py,MIT,Hazuki Ishida
+analysis/plot_results.py,MIT,Hazuki Ishida
+analysis/rebuild_from_archives.py,MIT,Hazuki Ishida
+analysis/report_findings.py,MIT,Hazuki Ishida
+analysis/summarize.py,MIT,Hazuki Ishida
+analysis/validate_production.py,MIT,Hazuki Ishida
+data-dictionary.md,CC-BY-4.0,Hazuki Ishida
+requirements.txt,Author documentation or configuration,Hazuki Ishida
+results/A20_vs_A100.csv,CC-BY-4.0,Hazuki Ishida
+results/Experiment_II_Grid_Chebyshev.pdf,CC-BY-4.0,Hazuki Ishida
+results/Experiment_II_Grid_Difference.pdf,CC-BY-4.0,Hazuki Ishida
+results/Experiment_II_Grid_Euclidean.pdf,CC-BY-4.0,Hazuki Ishida
+results/Experiment_II_Grid_Summary.csv,CC-BY-4.0,Hazuki Ishida
+results/Experiment_II_Threshold_Counts.pdf,CC-BY-4.0,Hazuki Ishida
+results/Experiment_I_Paired_Coal_Share.pdf,CC-BY-4.0,Hazuki Ishida
+results/Experiment_I_Spatial_Bands.pdf,CC-BY-4.0,Hazuki Ishida
+results/Experiment_I_Summary.csv,CC-BY-4.0,Hazuki Ishida
+results/Run_Level_Results.csv,CC-BY-4.0,Hazuki Ishida
+results/Spatial_Band_Results.csv,CC-BY-4.0,Hazuki Ishida
+results/Spatial_Band_Summary.csv,CC-BY-4.0,Hazuki Ishida
+results/Threshold_80_Transitions.csv,CC-BY-4.0,Hazuki Ishida
+results/Threshold_Counts_by_PCF.csv,CC-BY-4.0,Hazuki Ishida
+settings/condition_manifest.csv,CC-BY-4.0,Hazuki Ishida
+settings/figure7_condition_summary.csv,CC-BY-4.0,Hazuki Ishida
+settings/run_inventory.csv,CC-BY-4.0,Hazuki Ishida
+settings/shared_effective_settings.json,Author documentation or configuration,Hazuki Ishida
+test_distance.py,MIT,Hazuki Ishida
